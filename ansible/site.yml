@@ -1,0 +1,24 @@
+---
+- name: Configure web server
+  hosts: web
+  become: true
+
+  tasks:
+    - name: Install nginx
+      ansible.builtin.dnf:
+        name: nginx
+        state: present
+
+    - name: Start and enable nginx
+      ansible.builtin.service:
+        name: nginx
+        state: started
+        enabled: true
+
+    - name: Deploy web page
+      ansible.builtin.copy:
+        content: |
+          <h1>Deployed with Terraform + Ansible</h1>
+          <p>Server: {{ inventory_hostname }}</p>
+        dest: /usr/share/nginx/html/index.html
+        mode: "0644"

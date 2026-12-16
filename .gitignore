@@ -1,0 +1,10 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+# Ansible
+ansible/inventory.ini
+# Keys
+*.pem
+aws-infra-key*
