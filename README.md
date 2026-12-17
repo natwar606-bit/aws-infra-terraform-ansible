@@ -95,7 +95,7 @@ Running `terraform apply` followed by `ansible-playbook site.yml` gives a workin
 
 **1. Clone the repository**
 
-    git clone https://github.com/ASLI_GITHUB_NAAM/aws-infra-terraform-ansible.git
+    git clone https://github.com/natwar606-bit/aws-infra-terraform-ansible.git
     cd aws-infra-terraform-ansible
 
 **2. Create an SSH key pair** (the public key is uploaded to AWS by Terraform)
@@ -133,12 +133,6 @@ Expected output:
 
 Run the playbook a second time. The recap should show `changed=0`, which confirms the configuration is idempotent: Ansible only changes what differs from the desired state.
 
-## Screenshots
-
-![terraform apply output](docs/screenshots/terraform-apply.png)
-![EC2 instance running in the AWS console](docs/screenshots/ec2-running.png)
-![Website served by nginx](docs/screenshots/website.png)
-
 ## Security Notes
 
 - SSH (port 22) is restricted to a single IP (`/32`) supplied through a variable, not hard-coded.
@@ -168,5 +162,5 @@ The `t3.micro` instance type is Free Tier eligible, but limits depend on when th
 **Natwar Kumar**
 
 - Portfolio: https://natwar-portfolio.vercel.app
-- GitHub: https://github.com/ASLI_GITHUB_NAAM
-- LinkedIn: https://www.linkedin.com/in/ASLI_ID
+- GitHub: : https://github.com/natwar606-bit
+- LinkedIn: LinkedIn: https://www.linkedin.com/in/natwarkumar7427
